@@ -1,0 +1,4 @@
+interface:
+  display_name: "Writing Technical Specs"
+  short_description: "Create and maintain living technical specs."
+  default_prompt: "Help me write or update a technical specification."
